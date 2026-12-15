@@ -1,16 +1,18 @@
-## Hi there 👋
+# Momen Ahmed Abdelrahman
 
-<!--
-**MomenAhmed104/MomenAhmed104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior AI Engineer building agentic AI workflows and LLM solutions - RAG, retrieval, and LLM apps in Python with LangChain and FastAPI.
 
-Here are some ideas to get you started:
+I build LLM and RAG systems end to end: retrieval, evaluation, and the FastAPI layer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[CV (PDF)](cv/Momen_Ahmed_AI_Engineer_CV.pdf)**
+
+## Projects
+
+- **[MarketLens](https://github.com/MomenAhmed104/marketlens)** - AI competitor-intelligence platform: finds the retailers selling the same products, reads their live pages, and returns price and availability comparisons.
+- **[LearnMind](https://github.com/MomenAhmed104/learnmind_rag_assistant)** - Arabic RAG study assistant over university course books (LangGraph, FAISS, Streamlit), evaluated with RAGAS on 214 questions.
+- **[Roofly](https://github.com/MomenAhmed104/Roofly-chatbot)** - Bilingual real-estate chat assistant routing between guided flows and a knowledge base (LangGraph, FastAPI, FAISS).
+- **[alzheimer-ai-project](https://github.com/MomenAhmed104/alzheimer-ai-project)** - Spatio-temporal graph convolutional network classifying Alzheimer's disease against healthy controls from 19-channel resting EEG.
+
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/moamen-ahmed11
